@@ -1,5 +1,3 @@
-## [Unreleased] ## [2.3.0]
-
 ### English
 
 # Changelog

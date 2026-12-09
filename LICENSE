@@ -1,0 +1,361 @@
+### English
+
+# MIT License
+
+Copyright (c) 2026 Adsum Blockchain
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the source code and associated files in this website repository (the
+"Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# SCOPE LIMITATION
+
+This license applies only to the website source code and other materials in
+this repository that are explicitly covered by this license.
+
+It does not apply to the Adsum compiler, its binaries, or any other Adsum
+software distributed under a separate license or EULA. Those products remain
+subject exclusively to their respective licensing terms.
+
+This license does not grant any rights to use the Adsum or Adsum Blockchain
+names, trademarks, logos, or other brand identifiers. Such rights are reserved
+by their respective owners.
+
+Third-party components and assets remain subject to their own applicable
+licenses and notices.
+
+
+### Español
+
+# Licencia MIT
+
+Copyright (c) 2026 Adsum Blockchain
+
+Por la presente se concede permiso, de forma gratuita, a cualquier persona que obtenga una copia del código fuente y los archivos asociados en este repositorio del sitio web (el "Software"), para tratar el Software sin restricción, incluyendo sin limitación los derechos a usar, copiar, modificar, fusionar, publicar, distribuir, sublicenciar y/o vender copias del Software, y para permitir a las personas a las que se les proporcione el Software hacer lo mismo, sujeto a las siguientes condiciones:
+
+El aviso de copyright anterior y este aviso de permiso se incluirán en todas las copias o partes sustanciales del Software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA, INCLUYENDO PERO NO LIMITADO A GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR Y NO INFRACCIÓN. EN NINGÚN CASO LOS AUTORES O TITULARES DEL COPYRIGHT SERÁN RESPONSABLES DE NINGUNA RECLAMACIÓN, DAÑOS U OTRA RESPONSABILIDAD, YA SEA EN UNA ACCIÓN DE CONTRATO, AGRAVIO O CUALQUIER OTRO MOTIVO, QUE SURJA DE, FUERA DE O EN CONEXIÓN CON EL SOFTWARE O EL USO U OTRO TIPO DE ACCIONES EN EL SOFTWARE.
+
+# LIMITACIÓN DE ALCANCE
+
+Esta licencia se aplica únicamente al código fuente del sitio web y a otros materiales en este repositorio que estén explícitamente cubiertos por esta licencia.
+
+No se aplica al compilador de Adsum, sus binarios ni a ningún otro software de Adsum distribuido bajo una licencia independiente o EULA. Dichos productos permanecen sujetos exclusivamente a sus respectivos términos de licencia.
+
+Esta licencia no otorga ningún derecho para utilizar los nombres, marcas comerciales, logotipos u otros identificadores de marca de Adsum o Adsum Blockchain. Dichos derechos están reservados por sus respectivos propietarios.
+
+Los componentes y activos de terceros permanecen sujetos a sus propias licencias y avisos aplicables.
+
+
+### 中文
+
+# MIT 许可证
+
+版权所有 (c) 2026 Adsum Blockchain
+
+特此免费授予任何获得本网站代码库中的源代码及相关文件（以下简称“本软件”）副本的人不受限制地处置本软件的权利，包括但不限于使用、复制、修改、合并、发布、分发、再许可和/或出售本软件副本的权利，以及允许向其提供本软件的人员这样做，但须符合以下条件：
+
+上述版权声明和本许可声明应包含在本软件的所有副本或实质性部分中。
+
+本软件按“原样”提供，不附带任何明示或暗示的保证，包括但不限于对适销性、特定用途适用性和非侵权性的保证。在任何情况下，作者或版权持有人均不对因本软件或本软件的使用或其他交易而产生、引起或与之相关的任何索赔、损害赔偿或其他责任承担责任，无论是在合同诉讼、侵权诉讼还是其他诉讼中。
+
+# 范围限制
+
+本许可证仅适用于本代码库中明确受本许可证涵盖的网站源代码及其他材料。
+
+本许可证不适用于 Adsum 编译器、其二进制文件或根据单独许可证或最终用户许可协议（EULA）分发的任何其他 Adsum 软件。这些产品仍完全受其各自许可条款的约束。
+
+本许可证不授予使用 Adsum 或 Adsum Blockchain 名称、商标、徽标或其他品牌标识的任何权利。此类权利由其各自所有者保留。
+
+第三方组件和资产仍受其各自适用的许可证和声明的约束。
+
+
+### हिन्दी
+
+# MIT लाइसेंस
+
+कॉपीराइट (c) 2026 Adsum Blockchain
+
+इस वेबसाइट रिपॉजिटरी में सोर्स कोड और संबंधित फ़ाइलों ("सॉफ़्टवेयर") की प्रति प्राप्त करने वाले किसी भी व्यक्ति को बिना किसी प्रतिबंध के सॉफ़्टवेयर में व्यवहार करने की अनुमति, निःशुल्क, एतद्द्वारा दी जाती है, जिसमें बिना किसी सीमा के सॉफ़्टवेयर की प्रतियों का उपयोग, प्रतिलिपि, संशोधन, विलय, प्रकाशन, वितरण, उप-लाइसेंस और/या बिक्री करने के अधिकार शामिल हैं, और जिन व्यक्तियों को सॉफ़्टवेयर प्रदान किया जाता है उन्हें ऐसा करने की अनुमति देने के अधिकार भी शामिल हैं, बशर्ते निम्नलिखित शर्तें पूरी हों:
+
+उपरोक्त कॉपीराइट सूचना और यह अनुमति सूचना सॉफ़्टवेयर की सभी प्रतियों या महत्वपूर्ण भागों में शामिल की जाएगी।
+
+सॉफ़्टवेयर "जैसा है" प्रदान किया जाता है, बिना किसी प्रकार की वारंटी के, व्यक्त या निहित, जिसमें व्यापारिकता, किसी विशेष उद्देश्य के लिए उपयुक्तता और गैर-उल्लंघन की वारंटी शामिल है, लेकिन इन्हीं तक सीमित नहीं है। किसी भी स्थिति में लेखक या कॉपीराइट धारक किसी भी दावे, क्षति या अन्य देयता के लिए उत्तरदायी नहीं होंगे, चाहे वह अनुबंध, अपकृत्य या अन्यथा की कार्रवाई में हो, जो सॉफ़्टवेयर या सॉफ़्टवेयर के उपयोग या अन्य व्यवहारों से, उसके बाहर या उसके संबंध में उत्पन्न हो।
+
+# कार्यक्षेत्र की सीमा
+
+यह लाइसेंस केवल इस रिपॉजिटरी में मौजूद वेबसाइट के सोर्स कोड और अन्य सामग्रियों पर लागू होता है जो स्पष्ट रूप से इस लाइसेंस के अंतर्गत आते हैं।
+
+यह Adsum कंपाइलर, इसकी बाइनरी फ़ाइलों, या किसी अलग लाइसेंस या EULA के तहत वितरित किसी अन्य Adsum सॉफ़्टवेयर पर लागू नहीं होता है। वे उत्पाद विशेष रूप से अपनी संबंधित लाइसेंसिंग शर्तों के अधीन रहते हैं।
+
+यह लाइसेंस Adsum या Adsum Blockchain के नाम, ट्रेडमार्क, लोगो या अन्य ब्रांड पहचानकर्ताओं का उपयोग करने का कोई अधिकार प्रदान नहीं करता है। ऐसे अधिकार उनके संबंधित स्वामियों द्वारा आरक्षित हैं।
+
+तृतीय-पक्ष घटक और संपत्तियां अपने स्वयं के लागू लाइसेंस और सूचनाओं के अधीन रहती हैं।
+
+
+### العربية
+
+رخصة MIT
+
+حقوق الطبع والنشر (c) 2026 Adsum Blockchain
+
+يُمنح الإذن بموجب هذا، مجاناً، لأي شخص يحصل على نسخة من الكود المصدري والملفات المرتبطة به في مستودع الموقع هذا ("البرنامج")، للتعامل في البرنامج دون قيود، بما في ذلك على سبيل المثال لا الحصر حقوق استخدام ونسخ وتعديل ودمج ونشر وتوزيع وترخيص من الباطن و/أو بيع نسخ من البرنامج، والسماح للأشخاص الذين يُقدَّم لهم البرنامج بالقيام بذلك، وفقاً للشروط التالية:
+
+يجب تضمين إشعار حقوق الطبع والنشر أعلاه وإشعار الإذن هذا في جميع نسخ البرنامج أو الأجزاء الجوهرية منه.
+
+يُقدَّم البرنامج "كما هو"، دون ضمان من أي نوع، صريح أو ضمني، بما في ذلك على سبيل المثال لا الحصر ضمانات القابلية للتسويق والملاءمة لغرض معين وعدم الانتهاك. لا يتحمل المؤلفون أو أصحاب حقوق الطبع والنشر بأي حال من الأحوال المسؤولية عن أي مطالبة أو أضرار أو مسؤولية أخرى، سواء في دعوى عقد أو تقصير أو غير ذلك، تنشأ عن أو خارج أو فيما يتعلق بالبرنامج أو استخدام البرنامج أو التعاملات الأخرى فيه.
+
+تحديد النطاق
+
+ينطبق هذا الترخيص فقط على الكود المصدري للموقع والمواد الأخرى الموجودة في هذا المستودع والمشمولة صراحةً بهذا الترخيص.
+
+لا ينطبق هذا الترخيص على مترجم (compiler) Adsum، أو ملفاته التنفيذية، أو أي برنامج آخر من Adsum يتم توزيعه بموجب ترخيص منفصل أو اتفاقية ترخيص المستخدم النهائي (EULA). وتظل تلك المنتجات خاضعة حصرياً لشروط الترخيص الخاصة بكل منها.
+
+لا يمنح هذا الترخيص أي حقوق لاستخدام أسماء أو علامات تجارية أو شعارات أو أي معرفات أخرى للعلامة التجارية الخاصة بـ Adsum أو Adsum Blockchain. وتظل هذه الحقوق محفوظة لأصحابها المعنيين.
+
+تظل مكونات وأصول الجهات الخارجية خاضعة للتراخيص والإشعارات الخاصة بها والمعمول بها.
+
+
+### বাংলা
+
+# MIT লাইসেন্স
+
+কপিরাইট (c) 2026 Adsum Blockchain
+
+এই ওয়েবসাইট রিপোজিটরিতে থাকা সোর্স কোড এবং সংশ্লিষ্ট ফাইলগুলোর ("সফটওয়্যার") অনুলিপি প্রাপ্ত যেকোনো ব্যক্তিকে বিনামূল্যে, এতদ্বারা অনুমতি প্রদান করা হচ্ছে যে, তারা কোনো বিধিনিষেধ ছাড়াই সফটওয়্যারটি ব্যবহার করতে পারবেন, যার মধ্যে সীমাবদ্ধতা ছাড়াই সফটওয়্যারটির অনুলিপি ব্যবহার, অনুলিপি তৈরি, পরিবর্তন, একত্রীকরণ, প্রকাশ, বিতরণ, সাব-লাইসেন্স এবং/অথবা বিক্রির অধিকার অন্তর্ভুক্ত রয়েছে, এবং যাদেরকে সফটওয়্যারটি সরবরাহ করা হয়েছে তাদেরও অনুরূপ করার অনুমতি দেওয়ার অধিকার রয়েছে, নিম্নলিখিত শর্তাবলী সাপেক্ষে:
+
+উপরোক্ত কপিরাইট বিজ্ঞপ্তি এবং এই অনুমতি বিজ্ঞপ্তিটি সফটওয়্যারটির সমস্ত অনুলিপি বা উল্লেখযোগ্য অংশে অন্তর্ভুক্ত করতে হবে।
+
+সফটওয়্যারটি "যেমন আছে" তেমনভাবে প্রদান করা হয়েছে, কোনো প্রকার ব্যক্ত বা অব্যক্ত ওয়ারেন্টি ছাড়াই, যার মধ্যে বাণিজ্যিক যোগ্যতা, কোনো নির্দিষ্ট উদ্দেশ্যে উপযুক্ততা এবং অ-লঙ্ঘনের ওয়ারেন্টি অন্তর্ভুক্ত, তবে এতে সীমাবদ্ধ নয়। কোনো অবস্থাতেই লেখক বা কপিরাইট ধারকগণ কোনো দাবি, ক্ষতি বা অন্যান্য দায়বদ্ধতার জন্য দায়ী থাকবেন না, তা চুক্তির অধীনে হোক, টর্ট বা অন্য কোনো কারণেই হোক, যা সফটওয়্যার থেকে, সফটওয়্যারের বাইরে বা সফটওয়্যার বা এর ব্যবহার বা অন্যান্য লেনদেনের সাথে সম্পর্কিত হয়ে উদ্ভূত হয়।
+
+# পরিধির সীমাবদ্ধতা
+
+এই লাইসেন্সটি শুধুমাত্র এই রিপোজিটরিতে থাকা ওয়েবসাইটের সোর্স কোড এবং অন্যান্য উপাদানগুলোর ক্ষেত্রে প্রযোজ্য যা স্পষ্টভাবে এই লাইসেন্সের আওতাভুক্ত।
+
+এটি Adsum কম্পাইলার, এর বাইনারি বা কোনো পৃথক লাইসেন্স বা EULA-এর অধীনে বিতরণকৃত অন্য কোনো Adsum সফটওয়্যারের ক্ষেত্রে প্রযোজ্য নয়। ওই পণ্যগুলো একচেটিয়াভাবে তাদের নিজ নিজ লাইসেন্সিং শর্তাবলীর অধীন থাকবে।
+
+এই লাইসেন্সটি Adsum বা Adsum Blockchain-এর নাম, ট্রেডমার্ক, লোগো বা অন্যান্য ব্র্যান্ড শনাক্তকারী ব্যবহারের কোনো অধিকার প্রদান করে না। এই ধরনের অধিকারসমূহ তাদের নিজ নিজ মালিকদের দ্বারা সংরক্ষিত।
+
+তৃতীয় পক্ষের উপাদান এবং সম্পদসমূহ তাদের নিজ নিজ প্রযোজ্য লাইসেন্স এবং বিজ্ঞপ্তির অধীন থাকবে।
+
+
+### Portuguese
+
+# Licença MIT
+
+Copyright (c) 2026 Adsum Blockchain
+
+A permissão é concedida, gratuitamente, a qualquer pessoa que obtenha uma cópia do código-fonte e dos arquivos associados neste repositório do site (o "Software"), para lidar com o Software sem restrições, incluindo, sem limitação, os direitos de usar, copiar, modificar, mesclar, publicar, distribuir, sublicenciar e/ou vender cópias do Software, e permitir que as pessoas a quem o Software é fornecido o façam, sujeito às seguintes condições:
+
+O aviso de copyright acima e este aviso de permissão devem ser incluídos em todas as cópias ou partes substanciais do Software.
+
+O SOFTWARE É FORNECIDO "COMO ESTÁ", SEM GARANTIA DE QUALQUER TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, MAS NÃO SE LIMITANDO ÀS GARANTIAS DE COMERCIALIZAÇÃO, ADEQUAÇÃO A UM DETERMINADO FIM E NÃO VIOLAÇÃO. EM NENHUM CASO OS AUTORES OU TITULARES DOS DIREITOS AUTORAIS SERÃO RESPONSÁVEIS POR QUALQUER REIVINDICAÇÃO, DANOS OU OUTRA RESPONSABILIDADE, SEJA EM UMA AÇÃO DE CONTRATO, ATO ILÍCITO OU DE OUTRA FORMA, DECORRENTE DE, FORA DE OU EM CONEXÃO COM O SOFTWARE OU O USO OU OUTRAS NEGOCIAÇÕES NO SOFTWARE.
+
+# LIMITAÇÃO DE ESCOPO
+
+Esta licença aplica-se apenas ao código-fonte do site e a outros materiais neste repositório que estejam explicitamente cobertos por esta licença.
+
+Ela não se aplica ao compilador Adsum, aos seus binários ou a qualquer outro software Adsum distribuído sob uma licença separada ou EULA. Esses produtos permanecem sujeitos exclusivamente aos seus respectivos termos de licenciamento.
+
+Esta licença não concede quaisquer direitos de uso dos nomes, marcas registradas, logotipos ou outros identificadores de marca da Adsum ou Adsum Blockchain. Tais direitos são reservados pelos seus respectivos proprietários.
+
+Componentes e ativos de terceiros permanecem sujeitos às suas próprias licenças e avisos aplicáveis.
+
+
+### Русский
+
+# Лицензия MIT
+
+Copyright (c) 2026 Adsum Blockchain
+
+Настоящим предоставляется бесплатное разрешение любому лицу, получившему копию исходного кода и сопутствующих файлов в этом репозитории веб-сайта («Программное обеспечение»), использовать Программное обеспечение без ограничений, включая, без ограничения, права на использование, копирование, изменение, объединение, публикацию, распространение, сублицензирование и/или продажу копий Программного обеспечения, а также лицам, которым предоставляется данное Программное обеспечение, при соблюдении следующих условий:
+
+Указанное выше уведомление об авторском праве и данное уведомление о разрешении должны быть включены во все копии или существенные части Программного обеспечения.
+
+ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ ПРЕДОСТАВЛЯЕТСЯ «КАК ЕСТЬ», БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ, ЯВНЫХ ИЛИ ПОДРАЗУМЕВАЕМЫХ, ВКЛЮЧАЯ, НО НЕ ОГРАНИЧИВАЯСЬ, ГАРАНТИЯМИ ТОВАРНОЙ ПРИГОДНОСТИ, СООТВЕТСТВИЯ ПО ЕГО КОНКРЕТНОМУ НАЗНАЧЕНИЮ И ОТСУТСТВИЯ НАРУШЕНИЙ ПРАВ. НИ В КАКОМ СЛУЧАЕ АВТОРЫ ИЛИ ПРАВООБЛАДАТЕЛИ НЕ НЕСУТ ОТВЕТСТВЕННОСТИ ПО КАКИМ-ЛИБО ИСКАМ, ЗА УЩЕРБ ИЛИ ПО ИНЫМ ТРЕБОВАНИЯМ, В ТОМ ЧИСЛЕ ПРИ ДЕЙСТВИИ КОНТРАКТА, ДЕЛИКТЕ ИЛИ ИНОЙ СИТУАЦИИ, ВОЗНИКШИМ ИЗ-ЗА ИСПОЛЬЗОВАНИЯ ПРОГРАММНОГО ОБЕСПЕЧЕНИЯ ИЛИ ИНЫХ ДЕЙСТВИЙ С ПРОГРАММНЫМ ОБЕСПЕЧЕНИЕМ.
+
+# ОГРАНИЧЕНИЕ ОБЛАСТИ ДЕЙСТВИЯ
+
+Настоящая лицензия распространяется только на исходный код веб-сайта и другие материалы в этом репозитории, которые прямо охвачены настоящей лицензией.
+
+Она не распространяется на компилятор Adsum, его бинарные файлы или любое другое программное обеспечение Adsum, распространяемое по отдельной лицензии или лицензионному соглашению с конечным пользователем (EULA). На эти продукты распространяются исключительно их соответствующие условия лицензирования.
+
+Настоящая лицензия не предоставляет никаких прав на использование названий, товарных знаков, логотипов или других идентификаторов бренда Adsum или Adsum Blockchain. Такие права сохраняются за их соответствующими владельцами.
+
+Сторонние компоненты и ресурсы остаются предметом их собственных применимых лицензий и уведомлений.
+
+
+### 日本語
+
+# MIT ライセンス
+
+Copyright (c) 2026 Adsum Blockchain
+
+本ウェブサイトリポジトリ内のソースコードおよび関連ファイル（以下「本ソフトウェア」）の複製を取得するすべての人に対し、本ソフトウェアを無制限に扱うことを無償で許可します。これには、本ソフトウェアの複製を使用、複製、変更、結合、公開、頒布、サブライセンス、および／または販売する権利、ならびに本ソフトウェアの提供を受けた人物に同様の行為を許可する権利が制限なく含まれますが、以下の条件に従うものとします。
+
+上記の著作権表示および本許諾表示を、本ソフトウェアのすべての複製または重要な部分に記載するものとします。
+
+本ソフトウェアは「現状有姿」で提供され、商品性、特定目的への適合性、および権利非侵害の保証を含むがこれらに限定されない、明示または黙示を問わずいかなる保証も行いません。作者または著作権者は、契約行為、不法行為、またはそれ以外であろうと、本ソフトウェアに起因または関連し、あるいは本ソフトウェアの使用またはその他の扱いによって生じるいかなる請求、損害、その他の義務についても一切の責任を負わないものとします。
+
+# 適用範囲の制限
+
+本ライセンスは、本リポジトリ内のウェブサイトのソースコードおよび本ライセンスの対象であることが明示されているその他のマテリアルにのみ適用されます。
+
+Adsum コンパイラ、そのバイナリ、または別途のライセンスもしくはエンドユーザー使用許諾契約（EULA）の下で配布されるその他の Adsum ソフトウェアには適用されません。これらの製品は、それぞれのライセンス条項のみに準拠します。
+
+本ライセンスは、Adsum または Adsum Blockchain の名称、商標、ロゴ、またはその他のブランド識別子を使用するいかなる権利も付与するものではありません。これらの権利はそれぞれの所有者に留保されます。
+
+サードパーティのコンポーネントおよびアセットは、それぞれの該当するライセンスおよび通知に従うものとします。
+
+
+### Bahasa Indonesia
+
+# Lisensi MIT
+
+Hak Cipta (c) 2026 Adsum Blockchain
+
+Izin dengan ini diberikan, secara gratis, kepada siapa pun yang memperoleh salinan kode sumber dan file terkait di repositori situs web ini ("Perangkat Lunak"), untuk menggunakan Perangkat Lunak tanpa batasan, termasuk tanpa batasan hak untuk menggunakan, menyalin, memodifikasi, menggabungkan, menerbitkan, mendistribusikan, mensublisensikan, dan/atau menjual salinan Perangkat Lunak, dan untuk mengizinkan orang-orang yang kepadanya Perangkat Lunak ini diberikan untuk melakukan hal yang sama, tunduk pada ketentuan berikut:
+
+Pemberitahuan hak cipta di atas dan pemberitahuan izin ini harus disertakan dalam semua salinan atau bagian penting dari Perangkat Lunak.
+
+PERANGKAT LUNAK INI DISEDIAKAN "SEBAGAIMANA ADANYA", TANPA JAMINAN APA PUN, TERSURAT MAUPUN TERSIRAT, TERMASUK NAMUN TIDAK TERBATAS PADA JAMINAN KELAYAKAN DIPERDAGANGKAN, KESESUAIAN UNTUK TUJUAN TERTENTU, DAN NON-PELANGGARAN. DALAM KEADAAN APA PUN PENULIS ATAU PEMEGANG HAK CIPTA TIDAK BERTANGGUNG JAWAB ATAS KLAIM, KERUSAKAN, ATAU KEWAJIBAN LAINNYA, BAIK DALAM TINDAKAN KONTRAK, PERBUATAN MELAWAN HUKUM, ATAU LAINNYA, YANG TIMBUL DARI, DI LUAR, ATAU SEHUBUNGAN DENGAN PERANGKAT LUNAK ATAU PENGGUNAAN ATAU URUSAN LAIN DALAM PERANGKAT LUNAK.
+
+# PEMBATASAN CAKUPAN
+
+Lisensi ini hanya berlaku untuk kode sumber situs web dan materi lain di repositori ini yang secara eksplisit tercakup dalam lisensi ini.
+
+Lisensi ini tidak berlaku untuk kompilator Adsum, binernya, atau perangkat lunak Adsum lainnya yang didistribusikan di bawah lisensi terpisah atau EULA. Produk-produk tersebut tetap tunduk secara eksklusif pada ketentuan lisensinya masing-masing.
+
+Lisensi ini tidak memberikan hak apa pun untuk menggunakan nama, merek dagang, logo, atau pengidentifikasi merek Adsum atau Adsum Blockchain lainnya. Hak-hak tersebut dilindungi oleh pemiliknya masing-masing.
+
+Komponen dan aset pihak ketiga tetap tunduk pada lisensi dan pemberitahuan mereka sendiri yang berlaku.
+
+
+### Français
+
+# Licence MIT
+
+Copyright (c) 2026 Adsum Blockchain
+
+L'autorisation est accordée, gratuitement, à toute personne obtenant une copie du code source et des fichiers associés dans ce dépôt de site web (le « Logiciel »), d'exploiter le Logiciel sans restriction, y compris, sans limitation, les droits d'utiliser, copier, modifier, fusionner, publier, distribuer, sous-licencier et/ou vendre des copies du Logiciel, et d'autoriser les personnes auxquelles le Logiciel est fourni à le faire, sous réserve des conditions suivantes :
+
+L'avis de droit d'auteur ci-dessus et le présent avis d'autorisation doivent être inclus dans toutes les copies ou parties substantielles du Logiciel.
+
+LE LOGICIEL EST FOURNI « TEL QUEL », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE, Y COMPRIS, MAIS SANS S'Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE, D'ADÉQUATION À UN USAGE PARTICULIER ET D'ABSENCE DE CONTREFAÇON. EN AUCUN CAS LES AUTEURS OU TITULAIRES DU DROIT D'AUTEUR NE POURRONT ÊTRE TENUS RESPONSABLES DE TOUTE RÉCLAMATION, TOUT DOMMAGE OU AUTRE RESPONSABILITÉ, QUE CE SOIT DANS LE CADRE D'UNE ACTION CONTRACTUELLE, DÉLICTUELLE OU AUTRE, DÉCOULANT DE, HORS DE OU EN RELATION AVEC LE LOGICIEL OU L'UTILISATION OU D'AUTRES INTERACTIONS AVEC LE LOGICIEL.
+
+# LIMITATION DE PORTÉE
+
+La présente licence s'applique uniquement au code source du site web et aux autres éléments de ce dépôt qui sont explicitement couverts par cette licence.
+
+Elle ne s'applique pas au compilateur Adsum, à ses binaires ni à tout autre logiciel Adsum distribué sous une licence distincte ou un CLUF (EULA). Ces produits restent soumis exclusivement à leurs conditions de licence respectives.
+
+La présente licence n'accorde aucun droit d'utilisation des noms, marques déposées, logos ou autres identifiants de marque d'Adsum ou d'Adsum Blockchain. Ces droits sont réservés par leurs propriétaires respectifs.
+
+Les composants et actifs tiers restent soumis à leurs propres licences et mentions applicables.
+
+
+### Deutsch
+
+# MIT-Lizenz
+
+Copyright (c) 2026 Adsum Blockchain
+
+Hiermit wird unentgeltlich jeder Person, die eine Kopie des Quellcodes und der zugehörigen Dateien in diesem Website-Repository (die „Software“) erhält, die Erlaubnis erteilt, uneingeschränkt mit der Software zu handeln, einschließlich und ohne Einschränkung der Rechte zur Nutzung, zum Kopieren, Ändern, Zusammenführen, Veröffentlichen, Verbreiten, Unterlizenzieren und/oder Verkaufen von Kopien der Software, und Personen, denen die Software zur Verfügung gestellt wird, dies unter den folgenden Bedingungen zu gestatten:
+
+Der obige Urheberrechtshinweis und dieser Genehmigungshinweis müssen in allen Kopien oder wesentlichen Teilen der Software enthalten sein.
+
+DIE SOFTWARE WIRD OHNE JEDE AUSDRÜCKLICHE ODER IMPLIZIERTE GARANTIE BEREITGESTELLT, EINSCHLIESSLICH DER GARANTIE DER MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK UND DER NICHTVERLETZUNG VON RECHTEN DRITTER. IN KEINEM FALL SIND DIE AUTOREN ODER URHEBERRECHTSINHABER FÜR JEGLICHE ANSPRÜCHE, SCHÄDEN ODER SONSTIGE HAFTUNG HAFTBAR, OB IN EINER VERTRAGSKLAGE, UNERLAUBTEN HANDLUNG ODER ANDERWEITIG, DIE SICH AUS, AUSSERHALB ODER IN VERBINDUNG MIT DER SOFTWARE ODER DER NUTZUNG ODER ANDEREN GESCHÄFTEN MIT DER SOFTWARE ERGEBEN.
+
+# GELTUNGSBEREICHSBESCHRÄNKUNG
+
+Diese Lizenz gilt nur für den Website-Quellcode und andere Materialien in diesem Repository, die ausdrücklich von dieser Lizenz abgedeckt sind.
+
+Sie gilt nicht für den Adsum-Compiler, dessen Binärdateien oder andere Adsum-Software, die unter einer separaten Lizenz oder einem EULA vertrieben wird. Diese Produkte unterliegen ausschließlich ihren jeweiligen Lizenzbedingungen.
+
+Diese Lizenz gewährt keinerlei Rechte zur Nutzung der Namen, Marken, Logos oder sonstigen Markenkennzeichen von Adsum oder Adsum Blockchain. Solche Rechte bleiben ihren jeweiligen Eigentümern vorbehalten.
+
+Komponenten und Assets von Drittanbietern unterliegen weiterhin ihren eigenen geltenden Lizenzen und Hinweisen.
+
+
+### Türkçe
+
+# MIT Lisansı
+
+Telif Hakkı (c) 2026 Adsum Blockchain
+
+Bu web sitesi deposundaki kaynak kodunun ve ilişkili dosyaların ("Yazılım") bir kopyasını edinen herhangi bir kişiye, Yazılımı kullanma, kopyalama, değiştirme, birleştirme, yayınlama, dağıtma, alt lisanslama ve/veya Yazılımın kopyalarını satma hakları dahil ancak bunlarla sınırlı olmamak üzere, Yazılım ile kısıtlama olmaksızın işlem yapma ve Yazılımın sağlandığı kişilere aşağıdaki koşullara tabi olarak bunu yapma izni verme yetkisi işbu belge ile ücretsiz olarak verilmektedir:
+
+Yukarıdaki telif hakkı bildirimi ve bu izin bildirimi, Yazılımın tüm kopyalarına veya önemli kısımlarına dahil edilecektir.
+
+YAZILIM, TİCARİ ELVERİŞLİLİK, BELİRLİ BİR AMACA UYGUNLUK VE İHLAL ETMEME GARANTİLERİ DAHİL ANCAK BUNLARLA SINIRLI OLMAMAK ÜZERE, AÇIK VEYA ZIMNİ HİÇBİR GARANTİ OLMAKSIZIN "OLDUĞU GİBİ" SAĞLANMAKTADIR. YAZARLAR VEYA TELİF HAKKI SAHİPLERİ HİÇBİR DURUMDA, YAZILIMDAN VEYA YAZILIMIN KULLANIMINDAN YA DA YAZILIMLA İLGİLİ DİĞER İŞLEMLERDEN KAYNAKLANAN, BUNLARIN DIŞINDA VEYA BUNLARLA BAĞLANTILI OLARAK ORTAYA ÇIKAN HİÇBİR İDDİA, HASAR VEYA DİĞER YÜKÜMLÜLÜKLERDEN, İSTER SÖZLEŞME DAVASI, İSTER HAKSIZ FİİL İSTERSE BAŞKA BİR SEBEPLE OLSUN, SORUMLU TUTULAMAZ.
+
+# KAPSAM SINIRLAMASI
+
+Bu lisans yalnızca bu depoda yer alan ve bu lisans kapsamına açıkça giren web sitesi kaynak kodu ve diğer materyaller için geçerlidir.
+
+Ayrı bir lisans veya Son Kullanıcı Lisans Sözleşmesi (EULA) altında dağıtılan Adsum derleyicisi, ikili dosyaları (binaries) veya diğer herhangi bir Adsum yazılımı için geçerli değildir. Söz konusu ürünler münhasıran kendi ilgili lisans koşullarına tabi olmaya devam eder.
+
+Bu lisans, Adsum veya Adsum Blockchain adlarını, ticari markalarını, logolarını veya diğer marka tanımlayıcılarını kullanma hakkı vermez. Bu tür haklar ilgili sahipleri tarafından saklı tutulmaktadır.
+
+Üçüncü taraf bileşenleri ve varlıkları, kendi geçerli lisanslarına ve bildirimlerine tabi olmaya devam eder.
+
+
+### 한국어
+
+# MIT 라이선스
+
+Copyright (c) 2026 Adsum Blockchain
+
+본 웹사이트 저장소의 소스 코드 및 관련 파일(이하 "소프트웨어")의 사본을 취득한 모든 사람에게 소프트웨어를 제한 없이 취급할 수 있는 권한이 무료로 부여됩니다. 여기에는 소프트웨어의 사본을 사용, 복사, 수정, 병합, 게시, 배포, 재라이선스 부여 및/또는 판매할 수 있는 권리와 소프트웨어를 제공받은 사람에게도 이를 허용할 수 있는 권리가 제한 없이 포함되며, 다음 조건을 따릅니다.
+
+위의 저작권 고지 및 본 허가 고지는 소프트웨어의 모든 사본 또는 상당 부분에 포함되어야 합니다.
+
+소프트웨어는 상품성, 특정 목적에의 적합성 및 비침해성에 대한 보증을 포함하되 이에 국한되지 않는 명시적 또는 묵시적 어떠한 보증도 없이 "있는 그대로" 제공됩니다. 어떠한 경우에도 저작자 또는 저작권자는 계약, 불법 행위 또는 기타 행위로 인하여 소프트웨어 또는 소프트웨어의 사용이나 기타 거래와 관련하여 발생하는 어떠한 청구, 손해 또는 기타 책임에 대해서도 책임을 지지 않습니다.
+
+# 적용 범위 제한
+
+본 라이선스는 본 저장소 내에서 본 라이선스의 적용을 받는 것으로 명시된 웹사이트 소스 코드 및 기타 자료에만 적용됩니다.
+
+별도의 라이선스 또는 최종 사용자 라이선스 계약(EULA)에 따라 배포되는 Adsum 컴파일러, 그 바이너리 또는 기타 모든 Adsum 소프트웨어에는 적용되지 않습니다. 해당 제품들은 전적으로 각각의 라이선스 약관의 적용을 받습니다.
+
+본 라이선스는 Adsum 또는 Adsum Blockchain의 이름, 상표, 로고 또는 기타 브랜드 식별자를 사용할 수 있는 어떠한 권리도 부여하지 않습니다. 이러한 권리는 각각의 소유자에게 유보됩니다.
+
+제3자 구성 요소 및 자산은 각각의 해당 라이선스 및 고지의 적용을 받습니다.
+
+
+### Italiano
+
+# Licenza MIT
+
+Copyright (c) 2026 Adsum Blockchain
+
+È concessa l'autorizzazione, a titolo gratuito, a chiunque ottenga una copia del codice sorgente e dei file associati in questo repository del sito web (il "Software"), di trattare il Software senza restrizioni, inclusi, senza limitazione, i diritti di utilizzare, copiare, modificare, unire, pubblicare, distribuire, concedere in sublicenza e/o vendere copie del Software, e di consentire alle persone a cui il Software viene fornito di fare lo stesso, alle seguenti condizioni:
+
+L'avviso di copyright di cui sopra e il presente avviso di autorizzazione devono essere inclusi in tutte le copie o parti sostanziali del Software.
+
+IL SOFTWARE VIENE FORNITO "COSÌ COM'È", SENZA GARANZIA DI ALCUN TIPO, ESPLICITA O IMPLICITA, INCLUSE, A TITOLO ESEMPLIFICATIVO MA NON ESAUSTIVO, LE GARANZIE DI COMMERCIABILITÀ, IDONEITÀ PER UNO SCOPO PARTICOLARE E NON VIOLAZIONE. IN NESSUN CASO GLI AUTORI O I TITOLARI DEL COPYRIGHT SARANNO RESPONSABILI PER QUALSIASI RECLAMO, DANNO O ALTRA RESPONSABILITÀ, SIA IN UN'AZIONE CONTRATTUALE, ILLECITO CIVILE O ALTRO, DERIVANTE DA, FUORI DA O IN CONNESSIONE CON IL SOFTWARE O L'USO O ALTRE OPERAZIONI NEL SOFTWARE.
+
+# LIMITAZIONE DELL'AMBITO DI APPLICAZIONE
+
+La presente licenza si applica esclusivamente al codice sorgente del sito web e agli altri materiali presenti in questo repository che sono esplicitamente coperti da questa licenza.
+
+Non si applica al compilatore Adsum, ai suoi file binari o a qualsiasi altro software Adsum distribuito sotto una licenza separata o un EULA. Tali prodotti rimangono soggetti esclusivamente ai rispettivi termini di licenza.
+
+La presente licenza non concede alcun diritto di utilizzare i nomi, i marchi, i loghi o altri identificativi del brand di Adsum o Adsum Blockchain. Tali diritti sono riservati ai rispettivi proprietari.
+
+I componenti e le risorse di terze parti rimangono soggetti alle proprie licenze e agli avvisi applicabili.
